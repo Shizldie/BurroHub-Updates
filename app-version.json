@@ -1,1 +1,1 @@
-{"versionCode":8,"versionName":"2.2","apk":"download/burrohub.apk","notes":"Every page has a \"Use Chrome\" button, for a site that won't work in BurroHub's own browser. Google switches to it by itself if its sign-in refuses."}
+{"versionCode":9,"versionName":"2.3","apk":"download/burrohub.apk","notes":"Every page has a \"Use Chrome\" button, for a site that won't work in BurroHub's own browser. New: BurroHub tells your own server whether each site loaded, got stuck or refused the sign-in (never what is on a page), so it can be fixed without asking you."}
