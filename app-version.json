@@ -1,1 +1,1 @@
-{"versionCode":7,"versionName":"2.1","apk":"download/burrohub.apk","notes":"Google Business numbers on the dashboard. A page can no longer stay on top of BurroHub's own screens."}
+{"versionCode":8,"versionName":"2.2","apk":"download/burrohub.apk","notes":"Every page has a \"Use Chrome\" button, for a site that won't work in BurroHub's own browser. Google switches to it by itself if its sign-in refuses."}
