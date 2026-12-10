@@ -21,6 +21,7 @@
       }
     ],
     "updated_at": "2026-12-09T12:44:05Z",
+    "failing_since": "2026-12-10T12:44:01Z",
     "needs_reconnect": true
   },
   "google_business": {
@@ -35,6 +36,7 @@
     "directions_28d": 22,
     "latest_reviews": [],
     "updated_at": "2026-12-10T12:44:01Z",
+    "failing_since": "",
     "needs_reconnect": false
   }
 }
