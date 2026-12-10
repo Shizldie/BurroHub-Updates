@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-12-10T12:44:01Z",
+  "updated_at": "2026-12-09T12:44:05Z",
+  "checked_at": "2026-12-10T12:44:01Z",
   "source": "Windsor.ai, refreshed by Claude",
   "facebook": {
     "page": "Byte Burro",
@@ -18,7 +19,9 @@
         "message": "🎄 Got a new laptop, console or video doorbell coming for Christmas? Byte Burro will set it up …",
         "reactions": 0
       }
-    ]
+    ],
+    "updated_at": "2026-12-09T12:44:05Z",
+    "needs_reconnect": true
   },
   "google_business": {
     "name": "Byte Burro",
@@ -30,6 +33,8 @@
     "calls_28d": 0,
     "website_clicks_28d": 1,
     "directions_28d": 22,
-    "latest_reviews": []
+    "latest_reviews": [],
+    "updated_at": "2026-12-10T12:44:01Z",
+    "needs_reconnect": false
   }
 }
