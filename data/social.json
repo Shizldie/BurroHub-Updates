@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-09T12:44:05Z",
-  "checked_at": "2026-12-10T15:07:20Z",
+  "checked_at": "2026-12-11T12:44:11Z",
   "source": "Windsor.ai, refreshed by Claude",
   "facebook": {
     "page": "Byte Burro",
@@ -30,12 +30,12 @@
     "review_url": "https://search.google.com/local/writereview?placeid=ChIJRzNr0HV5bIcRJ7Xf7_FrkvI",
     "rating": 0,
     "reviews": 0,
-    "views_28d": 45,
+    "views_28d": 46,
     "calls_28d": 0,
     "website_clicks_28d": 1,
     "directions_28d": 22,
     "latest_reviews": [],
-    "updated_at": "2026-12-10T15:07:20Z",
+    "updated_at": "2026-12-11T12:44:11Z",
     "failing_since": "",
     "needs_reconnect": false
   }
